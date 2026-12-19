@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Harcama Takibi",
+    "slug": "harcama-takibi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "harcamatakibi",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "baseUrl": "/harcama-takibi"
+    }
+  }
+}
